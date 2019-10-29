@@ -1,5 +1,11 @@
 # How to use KPSimpleBackup
 
+## Content
+[Initial Setup](#initial-setup)  
+[General Settings](#general-settings)  
+[Advanced Settings](#advanced-settings)  
+[Network Shares / Samba / etc]()  
+
 ## Initial Setup
 To enable Backups simply go to `Tools -> KPSimpleBackup -> Settings` and add at least one folder where the backup files should be stored.
 
