@@ -1,4 +1,4 @@
-# How to use KPSimpleBackup
+# Usage Guide
 
 ## Content
 [Initial Setup](#initial-setup)  
