@@ -4,7 +4,7 @@
 [Initial Setup](#initial-setup)  
 [General Settings](#general-settings)  
 [Advanced Settings](#advanced-settings)  
-[Network Shares / Samba / etc]()  
+[Network Shares / Samba / etc](#network-shares--samba--etc)  
 
 ## Initial Setup
 To enable Backups simply go to `Tools -> KPSimpleBackup -> Settings` and add at least one folder where the backup files should be stored.
@@ -36,4 +36,4 @@ The Long Term Backup (LTB) Feature can be used to keep a longer history of your 
 LTB's are triggered every time, when the "normal backup" is triggered as well and they will be stored in a subfolder (of your backup location(s)) called `<your-file-name>_long-term-backups`.
 
 ## Network Shares / Samba / etc
-~ WIP ~
+You can select network shares as well as your backup location. You can either type in the URL, e.g. `\\myshare\folder\backup` in the folder-selection-dialog in the path-bar at the top; or you mount your network share as a drive and select it as a usual local drive in the folder-selection.
