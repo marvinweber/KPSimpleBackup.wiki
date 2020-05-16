@@ -37,3 +37,6 @@ LTB's are triggered every time, when the "normal backup" is triggered as well an
 
 ## Network Shares / Samba / etc
 You can select network shares as well as your backup location. You can either type in the URL, e.g. `\\myshare\folder\backup` in the folder-selection-dialog in the path-bar at the top; or you mount your network share as a drive and select it as a usual local drive in the folder-selection.
+
+## Relative Backup path
+upcoming in Version 1.3
